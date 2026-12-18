@@ -2,7 +2,7 @@ name: Sync upstream worker folder
 
 on:
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '17 0 * * *'
   workflow_dispatch:
 
 jobs:
