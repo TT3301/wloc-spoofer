@@ -7,6 +7,8 @@ on:
 
 jobs:
   sync:
+    # Failures stay silent (no failure mail); the daily assistant check repairs stuck forks.
+    continue-on-error: true
     runs-on: ubuntu-latest
     permissions:
       contents: write
